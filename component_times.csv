@@ -1,0 +1,6 @@
+Component,Mean (ms),Std Dev (ms),Percentage of Total (%)
+Local File Write,0.335,0.1171,0.63
+SHA-256 Generation,0.0168,0.0062,0.03
+Transaction Submission,50.5335,7.6675,95.47
+Confirmation Waiting*,2.0397,1.0512,3.85
+Total Blockchain Write,52.9301,7.7621,100.0

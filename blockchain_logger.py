@@ -68,6 +68,14 @@ def write_log(message: str):
     # Compute SHA-256 hash
     log_hash = hash_log(log_entry)
 
+    current_index = contract.functions.getCount().call()
+    with open("hashes.log", "a") as f:
+        f.write(
+                f"Index: {current_index} | "
+                f"Log: {log_entry} | "
+                f"Hash: {log_hash}\n"
+                )
+
     # Send hash to blockchain
     tx = contract.functions.storeHash(log_hash).transact({'from': account})
     receipt = w3.eth.wait_for_transaction_receipt(tx)
@@ -101,10 +109,20 @@ def verify_log(index: int):
 
     chain_hash = contract.functions.getHash(index).call()
 
+    verification_result = (local_hash == chain_hash)
+
+    with open("verification.log", "a") as f:
+        f.write(
+            f"Index: {index} | "
+            f"Local Hash: {local_hash} | "
+            f"Blockchain Hash: {chain_hash} | "
+            f"Result: {'PASS' if verification_result else 'FAIL'}\n"
+                )
+
     end = time.time()
 
-    return (local_hash == chain_hash), (end - start)
-
+    return verification_result, (end - start)
+    
 
 def tamper_log(index: int):
     """

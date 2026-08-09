@@ -1,0 +1,7 @@
+attack,verified_index,verification_result,detected,verification_time
+Single-entry modification,768,False,True,0.018180131912231445
+Multiple-entry modification,"838,271,190,973,638",False,True,0.015004825592041016
+Deletion,643,False,True,0.018101930618286133
+Insertion,320,False,True,0.01919412612915039
+Reordering,"496,557",False,True,0.01704418659210205
+Truncation,800,False,True,

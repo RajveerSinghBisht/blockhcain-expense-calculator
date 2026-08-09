@@ -8,8 +8,7 @@ from blockchain_logger import write_log as b_write
 from blockchain_logger import verify_log
 overall_start = time.time()
 
-#WORKLOADS = [100,1000,10000]
-WORKLOADS = [100, 1000]
+WORKLOADS = [100, 1000, 10000, 50000, 100000]
 
 results = []
 
