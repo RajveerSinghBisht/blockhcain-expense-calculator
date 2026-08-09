@@ -14,10 +14,10 @@ The study does not propose a new blockchain logging architecture. Instead, it ev
 
 | Workload | Log Entries |
 |:---:|---:|
-| 🟢 Small | 100 |
-| 🟡 Medium | 1,000 |
-| 🟠 Large | 10,000 |
-| 🔴 High-volume | 50,000 |
+| 🟢    Small | 100 |
+| 🟡    Medium | 1,000 |
+| 🟠    Large | 10,000 |
+| 🔴    High-volume | 50,000 |
 
 The evaluation examines:
 
